@@ -1,0 +1,48 @@
+{
+  "name": "coffeetrove-warm-theme",
+  "displayName": "CoffeeTrove Warm",
+  "description": "A warm, coffee-inspired dark theme by CoffeeTrove. Rich espresso browns meet vibrant hot pink accents for a cozy yet energetic coding experience.",
+  "version": "1.0.0",
+  "publisher": "arnaudleroy-studio",
+  "author": {
+    "name": "Arnaud Leroy"
+  },
+  "license": "MIT",
+  "homepage": "https://coffeetrove.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arnaudleroy-studio/coffeetrove-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/arnaudleroy-studio/coffeetrove-vscode/issues"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "coffee",
+    "warm",
+    "brown",
+    "pink",
+    "coffeetrove",
+    "color-theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "CoffeeTrove Warm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/coffeetrove-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#1a1210",
+    "theme": "dark"
+  }
+}
